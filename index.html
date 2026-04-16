@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Облачный Дворец: Приключения Кролика 🐰</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="menu">
+        <div class="menu-content">
+            <h1>🐰 Облачный Дворец</h1>
+            <p class="subtitle">Приключения маленького кролика в небесах!</p>
+            <div class="buttons">
+                <button class="btn easy" onclick="startGame('easy')">Лёгкий 🌤️</button>
+                <button class="btn medium" onclick="startGame('medium')">Средний ☁️</button>
+                <button class="btn hard" onclick="startGame('hard')">Сложный ⛈️</button>
+            </div>
+            <p class="instructions">Управление: WASD / Стрелки | Цель: Дойди до морковки на каждом уровне! 🥕</p>
+        </div>
+    </div>
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    <div id="winScreen">
+        <div class="win-content">
+            <h1>🥕 Поздравляем! 🐰</h1>
+            <p>Ты прошёл все 5 уровней этой сложности!</p>
+            <div class="carrot-anim">🥕</div>
+            <button class="btn win-btn" onclick="backToMenu()">Вернуться в меню</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
